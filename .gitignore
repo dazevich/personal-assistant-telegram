@@ -1,0 +1,8 @@
+.env
+.env.local
+*.log
+*.test
+coverage.out
+.DS_Store
+.idea/
+.vscode/
